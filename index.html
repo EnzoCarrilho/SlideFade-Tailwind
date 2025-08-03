@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Atividade Silide Fade</title>
+
+        <style type="text/tailwindcss">
+        @theme {
+            --animate-fade: slider 12s infinite, fade 4s;
+
+            @keyframes slider {
+                 0%, 33% {
+                    background-image: url(./img/cantina.jpg);
+                    --text-description: "Comida boa!"
+                }
+                    34%, 66% {
+                    background-image: url(./img/pingas.jpg);
+                    --text-description: "Jogadores de ping-pong!"
+                 }
+                    67%, 100% {
+                    background-image: url(./img/biblioteca.jpg);
+                    --text-description: "Lugar confortável!"
+                }
+            }
+            @keyframes fade {
+                0% {
+                    opacity: 0;
+                }
+                15%, 85% {
+                    opacity: 1;
+                }
+                100% {
+                    opacity: 0;
+                }
+            }
+            
+        }
+    </style>
+
+</head>
+<body>
+    <div class="absolute shadow-[0_0_16px_#000] w-[80%] h-[80%] overflow-hidden rounded-[12px]">
+
+    </div>
+</body>
+    
+
+</html>
